@@ -1,10 +1,10 @@
-# 🏛️ Architecture Overview — Adamos RTOS
+# Architecture Overview — Adamos RTOS
 
 Adamos is built as a modular, safety-critical Rust workspace separating hard real-time kernel primitives, cyber-physical HAL drivers, IPC messaging, physics simulation, and bare-metal target emulation.
 
 ---
 
-## 📦 Kernel Modules & Crates Breakdown
+## Kernel Modules & Crates Breakdown
 
 ```
 adamos/

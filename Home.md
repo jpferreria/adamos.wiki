@@ -1,10 +1,10 @@
-# 🧠 Welcome to the Adamos RTOS Wiki
+# Welcome to the Adamos RTOS Wiki
 
 **Adamos** (derived from *Adaptive Autonomous Operating System*) is a safety-critical, hard real-time operating system (RTOS) microkernel and cognitive runtime environment engineered specifically for **autonomous thinking machines**, **embodied AI robotics**, **cyber-physical systems**, and **edge neuromorphic hardware**.
 
 ---
 
-## 🏛️ System Architecture Overview
+## System Architecture Overview
 
 ```mermaid
 graph TD
@@ -22,9 +22,9 @@ graph TD
     end
 
     subgraph VisualizerSuite ["Interactive Dual Web Visualizer Suite"]
-        ARENA_VIS["🛡️ Arena Visualizer (visualizer/index.html)"]
-        MAZE_VIS["🕹️ Pac-Man Maze Solver (visualizer/maze.html)"]
-        LLM_DRAWER["🤖 LLM Cognitive Log Slide-Over Drawer"]
+        ARENA_VIS["Arena Visualizer (visualizer/index.html)"]
+        MAZE_VIS["Pac-Man Maze Solver (visualizer/maze.html)"]
+        LLM_DRAWER["LLM Cognitive Log Slide-Over Drawer"]
     end
 
     CognitiveLayer <-->|Bounded IPC Queue| RTOSEngine
@@ -33,18 +33,18 @@ graph TD
 
 ---
 
-## ⚡ Quick Navigation
+## Quick Navigation
 
 | Topic | Description |
 | :--- | :--- |
-| **[🏛️ Architecture Overview](Architecture-Overview)** | Deep-dive into microkernel crates (`adamos-core`, `adamos-sched`, `adamos-ipc`, `adamos-hal`, `adamos-target-qemu`). |
-| **[🧠 Cognitive Engine & SLM Integration](Cognitive-Engine-&-SLM-Integration)** | Details on local Ollama Gemma 2 integration, 2D Artificial Potential Fields, LiDAR raycasting, and safety watchdogs. |
-| **[🕹️ Interactive Visualizers Guide](Interactive-Visualizers-Guide)** | Walkthrough of the **Arena Visualizer**, **Pac-Man Maze Solver**, and **LLM Cognitive Log Drawer**. |
-| **[🏆 Milestones & Verification Matrix](Milestones-&-Verification)** | Complete breakdown of completed Milestones 1 through 11 and workspace unit test suite results. |
+| **[Architecture Overview](Architecture-Overview)** | Deep-dive into microkernel crates (`adamos-core`, `adamos-sched`, `adamos-ipc`, `adamos-hal`, `adamos-target-qemu`). |
+| **[Cognitive Engine & SLM Integration](Cognitive-Engine-&-SLM-Integration)** | Details on local Ollama Gemma 2 integration, 2D Artificial Potential Fields, LiDAR raycasting, and safety watchdogs. |
+| **[Interactive Visualizers Guide](Interactive-Visualizers-Guide)** | Walkthrough of the **Arena Visualizer**, **Pac-Man Maze Solver**, and **LLM Cognitive Log Drawer**. |
+| **[Milestones & Verification Matrix](Milestones-&-Verification)** | Complete breakdown of completed Milestones 1 through 11 and workspace unit test suite results. |
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ```bash
 # 1. Clone the Main Repository

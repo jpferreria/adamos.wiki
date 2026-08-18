@@ -1,10 +1,10 @@
-### 🧠 Adamos RTOS Wiki
+### Adamos RTOS Wiki
 
-* **[🏠 Home](Home)**
-* **[🏛️ Architecture Overview](Architecture-Overview)**
-* **[🧠 Cognitive Engine & SLM Integration](Cognitive-Engine-&-SLM-Integration)**
-* **[🕹️ Interactive Visualizers Guide](Interactive-Visualizers-Guide)**
-* **[🏆 Milestones & Verification Matrix](Milestones-&-Verification)**
+* **[Home](Home)**
+* **[Architecture Overview](Architecture-Overview)**
+* **[Cognitive Engine & SLM Integration](Cognitive-Engine-&-SLM-Integration)**
+* **[Interactive Visualizers Guide](Interactive-Visualizers-Guide)**
+* **[Milestones & Verification Matrix](Milestones-&-Verification)**
 
 ---
 

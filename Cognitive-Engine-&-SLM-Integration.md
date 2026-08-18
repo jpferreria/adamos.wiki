@@ -1,14 +1,14 @@
-# 🧠 Cognitive Engine & SLM Integration — Adamos RTOS
+# Cognitive Engine & SLM Integration — Adamos RTOS
 
 Adamos bridges edge AI decision-making with hard real-time physical control by streaming multimodal sensor data directly into local Small Language Models (SLMs) running under strict safety watchdog boundaries.
 
 ---
 
-## 🦙 Local Ollama SLM Decision Engine (`adamos-env`)
+## Local Ollama SLM Decision Engine (`adamos-env`)
 
 Adamos integrates locally with **Ollama** running **Gemma 2 (`gemma:2b`)** over HTTP (`http://localhost:11434`).
 
-### 🔄 Perception-Actuation Loop Sequence
+### Perception-Actuation Loop Sequence
 1. **Sensor Ingestion**: The 32-beam 360° LiDAR generator samples obstacle distances and boundary vectors.
 2. **Prompt Formatting**: Constructs structured perception prompts containing current pose $(x, y, \theta)$, distance to nearest obstacles, and goal coordinates.
 3. **Structured JSON Parsing**: Parses Gemma's response into steering trajectory vectors $(\text{speed}, \text{steer\_angle}, \text{confidence})$.
@@ -16,7 +16,7 @@ Adamos integrates locally with **Ollama** running **Gemma 2 (`gemma:2b`)** over 
 
 ---
 
-## 🌀 2D Artificial Potential Vector Field Engine
+## 2D Artificial Potential Vector Field Engine
 
 To prevent limit cycles and circular spinning loops near walls or sharp corners, Adamos implements a **2D Net Repulsive Vector Field Engine**:
 
@@ -29,7 +29,7 @@ $$\mathbf{F}_{\text{net}} = \sum_{i=1}^{N} \mathbf{F}_{\text{rep, } i} + \sum_{j
 
 ---
 
-## 🛡️ ISO 26262 Emergency Watchdog Interlock
+## ISO 26262 Emergency Watchdog Interlock
 
 ```
 [ Cognitive Task (gemma:2b) ] ──( 50ms SLM Delay )──> [ EmergencyWatchdog ]
